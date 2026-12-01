@@ -173,6 +173,8 @@ for i in range(n):
 while True:
 
     print("\n----- BST OPERATIONS -----")
+
+
     print("1. Insert")
     print("2. Search")
     print("3. Inorder Traversal")
@@ -237,20 +239,22 @@ while True:
         tree.count_level_wise(tree.root)
 
     elif choice == 11:
-        result = tree.find_min(tree.root)
+        # result = tree.find_min(tree.root)
 
-        if result is None:
-            print("Tree is empty")
-        else:
-            print("Minimum value:", result.data)
+        # if result is None:
+        #     print("Tree is empty")
+        # else:
+        #     print("Minimum value:", result.data)
+        print("minimum value:", tree.find_min(tree.root).data)
 
     elif choice == 12:
-        result = tree.find_max(tree.root)
+        # result = tree.find_max(tree.root)
 
-        if result is None:
-            print("Tree is empty")
-        else:
-            print("Maximum value:", result.data)
+        # if result is None:
+        #     print("Tree is empty")
+        # else:
+        #     print("Maximum value:", result.data)
+        print("maximum value:", tree.find_max(tree.root).data)
 
     elif choice == 13:
         print("Exiting program...")

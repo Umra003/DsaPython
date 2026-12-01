@@ -39,6 +39,7 @@ class Stack:
             temp.append(self.stack.pop())
 
         self.stack = temp
+        print(temp)
         print("Stack reversed successfully")
 
 
