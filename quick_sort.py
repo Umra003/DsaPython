@@ -38,9 +38,9 @@ def quick_sort(arr, low, high):
 
         pi = partition(arr, low, high)
 
-        quick_sort(arr, low, pi - 1)   
+        quick_sort(arr, low, pi - 1)  #This sorts the elements on the left side of the pivot.
 
-        quick_sort(arr, pi + 1, high)
+        quick_sort(arr, pi + 1, high) #This sorts the elements on the right side of the pivot.
 
 
 # Taking input from user
