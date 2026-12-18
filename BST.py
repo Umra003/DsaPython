@@ -13,6 +13,7 @@ class BST:
 
     # INSERTION
     def insert(self, root, data):
+        
         if root is None:
             return Node(data)
 
