@@ -30,7 +30,7 @@ n = int(input("Enter number of elements: "))
 arr = []
 
 for i in range(n):
-    element = int(input(f"Enter element {i+1}: "))
+    element = int(input("Enter element : "))
     arr.append(element)
 
 # Sorting the array
