@@ -18,10 +18,10 @@ def partition(arr, low, high):
 
     while i <= j:
 
-        while i <= high and arr[i] <= pivot:
+        while i <= high and arr[i] <= pivot: #visiting till we get an element greater than pivot
             i += 1
 
-        while arr[j] > pivot:
+        while arr[j] > pivot: #visiting till we get an element smaller than pivot   
             j -= 1
 
         if i < j:
