@@ -48,7 +48,7 @@ def merge(left, right):
     return result
 
 
-# Taking input without map()
+#user input for the list of numbers
 n = int(input("Enter number of elements: "))
 
 arr = []
